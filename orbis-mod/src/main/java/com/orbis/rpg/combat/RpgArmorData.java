@@ -28,21 +28,5 @@ public record RpgArmorData(
             ).apply(instance, RpgArmorData::new)
     );
 
-    public static final StreamCodec<ByteBuf, RpgArmorData> STREAM_CODEC = StreamCodec.composite(
-            ByteBufCodecs.STRING_UTF8.map(ItemRarityTier::valueOf, ItemRarityTier::name),
-            RpgArmorData::rarity,
-            ByteBufCodecs.STRING_UTF8,
-            RpgArmorData::requiredClassId,
-            ByteBufCodecs.VAR_INT,
-            RpgArmorData::requiredClassLevel,
-            ByteBufCodecs.DOUBLE,
-            RpgArmorData::bonusMaxMana,
-            ByteBufCodecs.DOUBLE,
-            RpgArmorData::bonusManaRegen,
-            ByteBufCodecs.DOUBLE,
-            RpgArmorData::bonusMagicDamage,
-            ByteBufCodecs.DOUBLE,
-            RpgArmorData::bonusSummonDamage,
-            RpgArmorData::new
-    );
+    public static final StreamCodec<ByteBuf, RpgArmorData> STREAM_CODEC = ByteBufCodecs.fromCodec(CODEC);
 }

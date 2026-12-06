@@ -6,6 +6,7 @@ import com.orbis.rpg.mob.entity.RunicGolemEntity;
 import com.orbis.rpg.mob.entity.ShadowStalkerEntity;
 import com.orbis.rpg.summon.entity.ArcaneWispEntity;
 import com.orbis.rpg.summon.entity.IronSentinelEntity;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.SpawnPlacementTypes;
@@ -18,8 +19,8 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 public final class OrbisEntities {
-    public static final DeferredRegister.Entities ENTITY_TYPES =
-            DeferredRegister.createEntities(OrbisMod.MOD_ID);
+    public static final DeferredRegister<EntityType<?>> ENTITY_TYPES =
+            DeferredRegister.create(Registries.ENTITY_TYPE, OrbisMod.MOD_ID);
 
     public static final DeferredHolder<EntityType<?>, EntityType<ArcaneWispEntity>> ARCANE_WISP =
             ENTITY_TYPES.register("arcane_wisp", () ->
