@@ -1,0 +1,19 @@
+{
+  "name": "ritual.orbis.forge_runeblade",
+  "center_item": "orbis:iron_greatsword",
+  "pedestal_items": [
+    "orbis:arcane_core",
+    "minecraft:amethyst_shard",
+    "minecraft:blaze_rod",
+    "minecraft:gold_ingot"
+  ],
+  "required_class": "orbis:warrior|orbis:mage",
+  "required_class_level": 2,
+  "mana_cost": 30.0,
+  "duration_ticks": 120,
+  "result_item": "orbis:runeblade",
+  "result_count": 1,
+  "xp_reward_general": 120,
+  "xp_reward_class": "orbis:warrior|orbis:mage",
+  "xp_reward_class_amount": 60
+}

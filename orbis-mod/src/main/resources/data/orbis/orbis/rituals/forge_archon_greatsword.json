@@ -1,0 +1,19 @@
+{
+  "name": "ritual.orbis.forge_archon_greatsword",
+  "center_item": "orbis:runeblade",
+  "pedestal_items": [
+    "orbis:archon_heart",
+    "orbis:runic_shard",
+    "minecraft:netherite_ingot",
+    "minecraft:blaze_rod"
+  ],
+  "required_class": "orbis:warrior",
+  "required_class_level": 3,
+  "mana_cost": 40.0,
+  "duration_ticks": 160,
+  "result_item": "orbis:archon_greatsword",
+  "result_count": 1,
+  "xp_reward_general": 240,
+  "xp_reward_class": "orbis:warrior",
+  "xp_reward_class_amount": 120
+}

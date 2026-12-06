@@ -1,0 +1,19 @@
+{
+  "name": "ritual.orbis.craft_arcane_core",
+  "center_item": "minecraft:diamond",
+  "pedestal_items": [
+    "minecraft:lapis_lazuli",
+    "minecraft:blaze_powder",
+    "minecraft:amethyst_shard",
+    "minecraft:gold_ingot"
+  ],
+  "required_class": "",
+  "required_class_level": 0,
+  "mana_cost": 15.0,
+  "duration_ticks": 80,
+  "result_item": "orbis:arcane_core",
+  "result_count": 1,
+  "xp_reward_general": 45,
+  "xp_reward_class": "orbis:mage|orbis:summoner",
+  "xp_reward_class_amount": 20
+}

@@ -1,0 +1,35 @@
+{
+  "display_name": "class.orbis.warrior",
+  "description": "class.orbis.warrior.desc",
+  "accent_color": 14711391,
+  "starter_available": true,
+  "unlock_bonuses": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ],
+  "per_level_bonuses": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.5,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.armor",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ritual.orbis.summon_archon_sigil",
+  "center_item": "minecraft:ender_eye",
+  "pedestal_items": [
+    "orbis:arcane_core",
+    "orbis:shadow_essence",
+    "orbis:runic_shard",
+    "minecraft:gold_block"
+  ],
+  "required_class": "",
+  "required_class_level": 0,
+  "mana_cost": 35.0,
+  "duration_ticks": 120,
+  "result_item": "orbis:archon_sigil",
+  "result_count": 1,
+  "xp_reward_general": 90,
+  "xp_reward_class": "",
+  "xp_reward_class_amount": 0
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ritual.orbis.consecrate_astral_bell",
+  "center_item": "orbis:spirit_bell_relic",
+  "pedestal_items": [
+    "orbis:arcane_core",
+    "minecraft:soul_lantern",
+    "minecraft:ghast_tear",
+    "minecraft:amethyst_shard"
+  ],
+  "required_class": "orbis:summoner|orbis:mage",
+  "required_class_level": 2,
+  "mana_cost": 40.0,
+  "duration_ticks": 120,
+  "result_item": "orbis:astral_bell_relic",
+  "result_count": 1,
+  "xp_reward_general": 130,
+  "xp_reward_class": "orbis:summoner|orbis:mage",
+  "xp_reward_class_amount": 70
+}

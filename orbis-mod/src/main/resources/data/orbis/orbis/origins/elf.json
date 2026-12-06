@@ -1,0 +1,23 @@
+{
+  "display_name": "origin.orbis.elf",
+  "description": "origin.orbis.elf.desc",
+  "accent_color": 6863236,
+  "xp_multiplier": 1.0,
+  "bonuses": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.12,
+      "operation": "add_multiplied_base"
+    },
+    {
+      "attribute": "orbis:ranged_damage",
+      "amount": 1.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "orbis:magic_damage",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

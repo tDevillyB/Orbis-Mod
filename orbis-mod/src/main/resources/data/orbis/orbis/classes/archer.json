@@ -1,0 +1,30 @@
+{
+  "display_name": "class.orbis.archer",
+  "description": "class.orbis.archer.desc",
+  "accent_color": 5152573,
+  "starter_available": true,
+  "unlock_bonuses": [
+    {
+      "attribute": "orbis:ranged_damage",
+      "amount": 1.5,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.04,
+      "operation": "add_multiplied_base"
+    }
+  ],
+  "per_level_bonuses": [
+    {
+      "attribute": "orbis:ranged_damage",
+      "amount": 0.75,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "amount": 0.015,
+      "operation": "add_multiplied_base"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "orbis:archon_heart"
+        }
+      ]
+    },
+    {
+      "rolls": 2.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "orbis:arcane_core",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "orbis:tome_of_wisdom",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "orbis:runic_shard",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "orbis:entities/archon_boss"
+}

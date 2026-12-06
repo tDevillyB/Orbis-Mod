@@ -1,0 +1,45 @@
+{
+  "display_name": "class.orbis.mage",
+  "description": "class.orbis.mage.desc",
+  "accent_color": 8086015,
+  "starter_available": true,
+  "unlock_bonuses": [
+    {
+      "attribute": "orbis:max_mana",
+      "amount": 50.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "orbis:mana_regen",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "orbis:magic_damage",
+      "amount": 1.5,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "orbis:max_summons",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ],
+  "per_level_bonuses": [
+    {
+      "attribute": "orbis:max_mana",
+      "amount": 15.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "orbis:mana_regen",
+      "amount": 0.4,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "orbis:magic_damage",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}

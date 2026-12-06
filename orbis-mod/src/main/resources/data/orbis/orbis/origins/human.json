@@ -1,0 +1,28 @@
+{
+  "display_name": "origin.orbis.human",
+  "description": "origin.orbis.human.desc",
+  "accent_color": 6000569,
+  "xp_multiplier": 1.15,
+  "bonuses": [
+    {
+      "attribute": "minecraft:generic.max_health",
+      "amount": 2.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "amount": 0.5,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "orbis:magic_damage",
+      "amount": 0.5,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "orbis:ranged_damage",
+      "amount": 0.5,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ritual.orbis.bind_archmage_staff",
+  "center_item": "orbis:apprentice_staff",
+  "pedestal_items": [
+    "orbis:arcane_core",
+    "minecraft:blaze_powder",
+    "minecraft:ender_eye",
+    "minecraft:gold_block"
+  ],
+  "required_class": "orbis:mage",
+  "required_class_level": 3,
+  "mana_cost": 50.0,
+  "duration_ticks": 140,
+  "result_item": "orbis:archmage_staff",
+  "result_count": 1,
+  "xp_reward_general": 150,
+  "xp_reward_class": "orbis:mage",
+  "xp_reward_class_amount": 80
+}

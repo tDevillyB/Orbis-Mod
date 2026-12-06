@@ -1,0 +1,19 @@
+{
+  "name": "ritual.orbis.awaken_astral_bow",
+  "center_item": "orbis:hunters_longbow",
+  "pedestal_items": [
+    "orbis:arcane_core",
+    "minecraft:ender_pearl",
+    "minecraft:glowstone_dust",
+    "minecraft:feather"
+  ],
+  "required_class": "orbis:archer",
+  "required_class_level": 2,
+  "mana_cost": 0.0,
+  "duration_ticks": 120,
+  "result_item": "orbis:astral_longbow",
+  "result_count": 1,
+  "xp_reward_general": 120,
+  "xp_reward_class": "orbis:archer",
+  "xp_reward_class_amount": 60
+}

@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "orbis:block/ritual_stone",
+    "stone": "orbis:block/ritual_stone",
+    "top": "orbis:block/ritual_altar_top",
+    "trim": "orbis:block/ritual_trim"
+  },
+  "elements": [
+    {
+      "from": [1, 0, 1],
+      "to": [15, 3, 15],
+      "faces": {
+        "north": {"texture": "#stone"},
+        "east": {"texture": "#stone"},
+        "south": {"texture": "#stone"},
+        "west": {"texture": "#stone"},
+        "up": {"texture": "#stone"},
+        "down": {"texture": "#stone"}
+      }
+    },
+    {
+      "from": [3, 3, 3],
+      "to": [13, 11, 13],
+      "faces": {
+        "north": {"texture": "#trim"},
+        "east": {"texture": "#trim"},
+        "south": {"texture": "#trim"},
+        "west": {"texture": "#trim"}
+      }
+    },
+    {
+      "from": [1, 11, 1],
+      "to": [15, 15, 15],
+      "faces": {
+        "north": {"texture": "#trim"},
+        "east": {"texture": "#trim"},
+        "south": {"texture": "#trim"},
+        "west": {"texture": "#trim"},
+        "up": {"texture": "#top"},
+        "down": {"texture": "#stone"}
+      }
+    }
+  ]
+}

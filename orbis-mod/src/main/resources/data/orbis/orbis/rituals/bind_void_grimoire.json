@@ -1,0 +1,19 @@
+{
+  "name": "ritual.orbis.bind_void_grimoire",
+  "center_item": "orbis:ember_grimoire",
+  "pedestal_items": [
+    "orbis:archon_heart",
+    "orbis:shadow_essence",
+    "orbis:arcane_core",
+    "minecraft:crying_obsidian"
+  ],
+  "required_class": "orbis:mage|orbis:summoner",
+  "required_class_level": 4,
+  "mana_cost": 65.0,
+  "duration_ticks": 160,
+  "result_item": "orbis:void_grimoire",
+  "result_count": 1,
+  "xp_reward_general": 260,
+  "xp_reward_class": "orbis:mage|orbis:summoner",
+  "xp_reward_class_amount": 130
+}

@@ -1,0 +1,19 @@
+{
+  "name": "ritual.orbis.inscribe_tome_of_wisdom",
+  "center_item": "minecraft:book",
+  "pedestal_items": [
+    "orbis:arcane_core",
+    "minecraft:experience_bottle",
+    "minecraft:lapis_lazuli",
+    "minecraft:gold_ingot"
+  ],
+  "required_class": "",
+  "required_class_level": 0,
+  "mana_cost": 25.0,
+  "duration_ticks": 100,
+  "result_item": "orbis:tome_of_wisdom",
+  "result_count": 1,
+  "xp_reward_general": 60,
+  "xp_reward_class": "",
+  "xp_reward_class_amount": 0
+}

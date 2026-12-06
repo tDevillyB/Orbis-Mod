@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "R R",
+    "D D"
+  ],
+  "key": {
+    "R": {"item": "orbis:runic_shard"},
+    "D": {"item": "minecraft:diamond"}
+  },
+  "result": {"count": 1, "id": "orbis:runic_boots"}
+}
